@@ -1,0 +1,3 @@
+- What broke: `normalize_city` case-sensitive issue, `min_years` took the last number (`nums[-1]`) instead of (`nums[-1]`)
+- What I changed: Fixed `normalize_city`, `min_years`, and `dedupe` in `jobfeed/feed.py` without modifying `tests/`, added `search(jobs, city=None, role_contains=None, fresher_only=True)` and exposed `GET /jobs` in `app.py`.
+- What I threw away: database storage and extra filters to keep it quick and simple.
